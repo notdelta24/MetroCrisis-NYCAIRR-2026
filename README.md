@@ -16,7 +16,7 @@ Download the HTML files and open them in a desktop browser such as Chrome or Saf
 | [metro-crisis-replay.html](metro-crisis-replay.html) | Recorded 3D playback and comparison findings |
 | [2D-experiment.html](2D-experiment.html) | Earlier 2D experimental prototype |
 
-The main simulator and replay require **no API key, backend, or package installation**. Use `replay.html` for a short demonstration and `main-sim.html` to try operating the network yourself.
+The main simulator and replay require no API key, backend, or package installation. Open metro-crisis-replay.html for a short demonstration or main-project.html to operate the network yourself.
 
 ## How to use the simulator
 
@@ -74,6 +74,14 @@ Gemini quota/rate-limit errors prevented reliable live evaluation. **The recorde
 
 AI coding tools assisted development and debugging. Verification included interface behavior, water and passenger accounting, and recorded replay consistency.
 
+## Team and contributions
+
+Metro Crisis was built by Adam Babayev, Jessica, and Joshua. This repository contains Adam’s maintained version of the [original team project](https://github.com/PRO-FLASH101/HackBU2026Hackathon-).
+
+- **Adam Babayev — Technical Lead:** Directed the transition from the initial game-oriented prototype to the final crisis-response simulator, rebuilding and extending its simulation behavior around the existing 3D city. Created the simplified 2D version, conceived and implemented the experimental LLM integration and replay comparison tools, and personally ran the replay verification tests. Adapted interface controls and text for the simulator.
+- **Jessica — Visual Design and UX/UI:** Contributed to the initial 3D city environment and polished its visual presentation and interface.
+- **Joshua — Initial Concept and Mechanics:** Originated the project concept and contributed to the initial 3D city environment and mechanics, including the rule-based adviser concept.
+  
 ## Scope and next steps
 
 Metro Crisis is an educational simulation, **not a validated MTA planning tool**. Station geometry, capacities, equipment performance, costs, and task durations are disclosed assumptions. 
