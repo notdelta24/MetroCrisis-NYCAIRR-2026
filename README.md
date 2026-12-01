@@ -12,9 +12,9 @@ Download the HTML files and open them in a desktop browser such as Chrome or Saf
 
 | File | Purpose |
 |---|---|
-| [main-sim.html](main-sim.html) | Interactive 3D simulator with human-alone and assisted rounds |
-| [replay.html](replay.html) | Recorded 3D playback and comparison findings |
-| [2d-exper.html](2d-exper.html) | Earlier 2D experimental prototype |
+| [main-sim.html](main-project.html) | Interactive 3D simulator with human-alone and assisted rounds |
+| [replay.html](metro-crisis-replay.html) | Recorded 3D playback and comparison findings |
+| [2d-exper.html](2d-experiment.html) | Earlier 2D experimental prototype |
 
 The main simulator and replay require **no API key, backend, or package installation**. Use `replay.html` for a short demonstration and `main-sim.html` to try operating the network yourself.
 
@@ -69,7 +69,7 @@ Gemini quota/rate-limit errors prevented reliable live evaluation. **The recorde
 
 - JavaScript, HTML, and CSS
 - Three.js for the 3D visualization
-- Node.js and provider APIs for the separate LLM experiments
+- Node.js and provider APIs for the separate LLM experiment
 - GitHub for collaboration and distribution
 
 AI coding tools assisted development and debugging. Verification included interface behavior, water and passenger accounting, and recorded replay consistency.
