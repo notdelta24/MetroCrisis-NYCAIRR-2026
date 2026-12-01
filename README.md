@@ -12,9 +12,9 @@ Download the HTML files and open them in a desktop browser such as Chrome or Saf
 
 | File | Purpose |
 |---|---|
-| [main-sim.html](main-project.html) | Interactive 3D simulator with human-alone and assisted rounds |
-| [replay.html](metro-crisis-replay.html) | Recorded 3D playback and comparison findings |
-| [2d-exper.html](2d-experiment.html) | Earlier 2D experimental prototype |
+| [main-project.html](main-project.html) | Interactive 3D simulator with human-alone and assisted rounds |
+| [metro-crisis-replay.html](metro-crisis-replay.html) | Recorded 3D playback and comparison findings |
+| [2D-experiment.html](2D-experiment.html) | Earlier 2D experimental prototype |
 
 The main simulator and replay require **no API key, backend, or package installation**. Use `replay.html` for a short demonstration and `main-sim.html` to try operating the network yourself.
 
@@ -61,7 +61,7 @@ Hazard exposure measures modeled passenger time in hazardous conditions. It is n
 
 ## Experimental LLM versions
 
-Separate OpenAI and Gemini integrations let an LLM choose an intervention from an unranked action menu, subject to human approval and execution checks. They require a local Node.js backend and private API key; follow their own setup instructions and never upload `.env`.
+An experimental Gemini integration lets an LLM choose an intervention from an unranked action menu, subject to human approval and execution checks. It requires a local Node.js backend and private API key; see the [setup instructions](llm-ver/gemini-project/README.md). Earlier experimental versions used OpenAI and Groq APIs; the Gemini version is included in this repository.
 
 Gemini quota/rate-limit errors prevented reliable live evaluation. **The recorded findings measure the rule-based adviser, not an LLM.**
 
